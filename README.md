@@ -5,6 +5,7 @@
 />
 
 <br br br>
+<br br br>
 ꧑utȶㅤㅤᧁꪮꪮⴆ
 <br br br>
 <br br br>
@@ -18,13 +19,8 @@ lines
 socials
 <br br br>
 <br br br>
-stalk my music
-lalala
-<br br br>
-lalalala
-<br br br>
-laallalala
-<br br br>
-<br br br>
-<br br br>
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31zfrq4daakpmessehenyd5vlufu&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zfrq4daakpmessehenyd5vlufu&cover_image=false&theme=novatorem&show_offline=false&background_color=f03d3a&interchange=true&profanity=false&hide_remaster=false&bar_color=f03d3a&bar_color_cover=false">
+  </a>
+</p>
 dropper thing
