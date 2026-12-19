@@ -11,7 +11,7 @@
 <br br br>
 เᥒƭpㅤㅤ6ᨰ5 ꯱p/꯱x 629ㅤㅤᥲlᨰᥲy꯱ เᨰꫀᥴ
 <br br br>
-꧑ulȶเƭᥲnɗꪮ꧑ㅤㅤᥴ𐨓*ƭㅤเɗ꧑
+꧑ulȶเƭᥲnɗꪮ꧑ㅤㅤᥴ*𐨓ƭㅤเɗ꧑
 <br br br>
 <br br br>
 <a href="https://pronouns.cc/@angwll">prns.cc</a>
