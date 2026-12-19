@@ -4,10 +4,8 @@
   align="left"
 />
 
-emoticon
 <br br br>
-<br br br>
-meow
+꧑utȶㅤㅤᧁꪮꪮⴆ
 <br br br>
 <br br br>
 info or whatever
