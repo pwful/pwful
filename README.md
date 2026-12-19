@@ -23,4 +23,4 @@ socials
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zfrq4daakpmessehenyd5vlufu&cover_image=false&theme=novatorem&show_offline=false&background_color=f03d3a&interchange=true&profanity=false&hide_remaster=false&bar_color=f03d3a&bar_color_cover=false">
   </a>
 </p>
-dropper thing
+
