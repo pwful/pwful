@@ -19,6 +19,8 @@
 <a href="https://pronouns.cc/@angwll">prns.cc</a>
 <br br br>
 <br br br>
-<img width="156" height="100" alt="image" src="https://github.com/user-attachments/assets/919fe572-3b1a-44cb-876a-c4cc8da5ec5d" />
+<img width="156" height="100" alt="tumblr_a0a6dbdc6c45589d467ea44ecf1feb2a_8d3e1dc1_250" src="https://github.com/user-attachments/assets/51a14034-e0cc-48de-ad85-899d2021fd1e" />
+
+<br br br>
 
 ᨰaᧁᧁเᥒᧁㅤ꧑ყㅤȶᥲเl!
